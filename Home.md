@@ -48,21 +48,6 @@ While the app has excellent interactive dashboards, a professional workflow requ
 * **Image Capture:** A function to capture high-resolution screenshots of the current 3D viewport or specific charts.
 * **Export to PDF/HTML:** The final step would be to compile all selected information and images into a clean, well-formatted PDF or standalone HTML file that can be easily shared.
 
-## Lighting Energy & Cost Estimator
-This feature would extend the electric lighting design capabilities to include energy consumption and operational cost analysis, providing a more holistic view of the lighting strategy.
-
-**Why it's useful:** It directly connects lighting design decisions to tangible outcomes like energy usage and cost, which are critical metrics for building owners and for achieving sustainability goals.
-
-**Key Components:**
-* **Lighting Power Density (LPD):** In the Artificial Lighting panel, add an input for the wattage of each luminaire. The app would automatically calculate the LPD (W/m²) for the space.
-* **Energy Calculation:** When running an annual simulation with daylighting controls enabled, the generated post-processing script would also calculate the total annual energy consumption (kWh/year) by factoring in the hours the lights are on and their dimming levels.
-* **Cost Input:** In the Project Setup panel, add a field for the local electricity cost (e.g., $/kWh).
-* **Results Dashboard:** Add a new section to the Analysis Dashboard to display the results:
-    * Calculated LPD (W/m²).
-    * Annual Lighting Energy Use (kWh/yr).
-    * Annual Lighting Operating Cost ($/yr).
-    * A comparison showing energy saved due to daylighting controls.
-
 ## Geometry Importer for Complex Models
 This feature would allow users to import geometry from common architectural modeling software, breaking free from the single parametric box and enabling analysis of more complex, real-world designs.
 
@@ -106,3 +91,21 @@ This feature would upgrade the existing AI Assistant with multimodal capabilitie
 * **Multimodal AI Integration:** Use a vision-capable AI model (like Gemini) to process both the user's text prompt and the uploaded image.
 * **Contextual Analysis:** The AI would analyze the image in the context of the current scene parameters. For example, a user could upload a rendering and ask, *"Why is this area so dark?"* The AI could analyze the image, identify the dark corner, and then check the scene data to determine if it's due to an overhang, low surface reflectance, or lack of electric lights in that area.
 * **Interactive Response:** The AI could respond by not only explaining the issue but also suggesting an action, such as *"The wall reflectance is only 0.2. Would you like me to increase it to 0.5?"*
+
+
+# Implemented
+
+## Lighting Energy & Cost Estimator
+This feature would extend the electric lighting design capabilities to include energy consumption and operational cost analysis, providing a more holistic view of the lighting strategy.
+
+**Why it's useful:** It directly connects lighting design decisions to tangible outcomes like energy usage and cost, which are critical metrics for building owners and for achieving sustainability goals.
+
+**Key Components:**
+* **Lighting Power Density (LPD):** In the Artificial Lighting panel, add an input for the wattage of each luminaire. The app would automatically calculate the LPD (W/m²) for the space.
+* **Energy Calculation:** When running an annual simulation with daylighting controls enabled, the generated post-processing script would also calculate the total annual energy consumption (kWh/year) by factoring in the hours the lights are on and their dimming levels.
+* **Cost Input:** In the Project Setup panel, add a field for the local electricity cost (e.g., $/kWh).
+* **Results Dashboard:** Add a new section to the Analysis Dashboard to display the results:
+    * Calculated LPD (W/m²).
+    * Annual Lighting Energy Use (kWh/yr).
+    * Annual Lighting Operating Cost ($/yr).
+    * A comparison showing energy saved due to daylighting controls.
